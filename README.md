@@ -52,16 +52,17 @@ A deep learning model for predicting daily stock closing prices using a **GRU (G
 Finance/
 ├── README.md
 ├── requirements.txt
-├── Notebook/
-│   └── Stock_price_prediction_Py-torch.ipynb  # Notebook with all cells
-├── Future Prediction/
-│   ├── MSFT_Predicted_graph.png
-│   └── gemini_analysis.md                     # AI Market Analysis 
-└── Graphs/
-    ├── image.png                              # Candlestick chart
-    ├── image-1.png                            # Error bar chart
-    ├── image-2.png                            # Actual vs Predicted chart
-    └── image-3.png                            # Training Loss (RMSE)
+└── src/
+    ├── Notebook/
+    │   └── Stock_price_prediction_Py-torch.ipynb  # Notebook with all cells
+    ├── Future Prediction/
+    │   ├── MSFT_Predicted_graph.png
+    │   └── gemini_analysis.md                     # AI Market Analysis 
+    └── Graphs/
+        ├── image.png                              # Candlestick chart
+        ├── image-1.png                            # Error bar chart
+        ├── image-2.png                            # Actual vs Predicted chart
+        └── image-3.png                            # Training Loss (RMSE)
 ```
 
 ---
@@ -210,14 +211,14 @@ Date               Actual  Predicted      Error       Type
 ### Visualizations
 
 - **Actual vs Predicted** line chart with error shading
-![alt text](Graphs/image-2.png)
+![alt text](src/Graphs/image-2.png)
 - **Error bar chart** with RMSE reference line
-![alt text](Graphs/image-1.png)
+![alt text](src/Graphs/image-1.png)
 - **Candlestick chart** with prediction overlays 
-![alt text](Graphs/image.png)
+![alt text](src/Graphs/image.png)
 
 - **Training Loss (RMSE)**
-![alt text](Graphs/image-3.png)
+![alt text](src/Graphs/image-3.png)
 
 
 ---
